@@ -1,0 +1,158 @@
+body {
+    background-color: rgb(170, 105, 105);
+}
+.main2 {
+    display: flex;
+    justify-content: space-evenly;
+}
+.m1 {
+    color: yellow;
+}
+h1 {
+    text-align: center;
+    color: white;
+}
+.m2 {
+    display: flex;
+    gap: 45px;
+    justify-content: center;
+}
+.tax {
+    font-size: x-large;
+    box-sizing: border-box;
+    font-weight: 700;
+   
+}
+.m3 {
+    color: blue;
+    font-size: x-large;
+}
+.box {
+    margin: auto;
+    background-color: black;
+    display: block;
+    margin-top: 20px;
+    height: 200px;
+    width: 300px;
+}
+.box img {
+    width: 300px;
+    height: 120px;
+}
+.box span {
+    word-wrap: break-word;
+    color: white;
+    font-size: large;
+    text-align: center;
+    margin-top: -20px;
+}
+.main {
+    margin: auto;
+    background-color: black;
+    display: block;
+    margin-top: 20px;
+    height: 200px;
+    width: 300px;
+}
+.main img {
+    width: 300px;
+    height: 120px;
+}
+.main span {
+    word-wrap: break-word;
+    color: white;
+    font-size: large;
+    text-align: center;
+    margin-top: -30px;
+    height: 220px;
+}
+.main3 {
+    margin: auto;
+    background-color: black;
+    display: block;
+    margin-top: 20px;
+    height: 200px;
+    width: 300px;
+    font-size: large;
+}
+.main3 img {
+    width: 300px;
+    height: 120px;
+}
+.main3 h1 {
+    margin-top: -1  0px;
+}
+.main3 span {
+    word-wrap: break-word;
+    color: white;
+    font-size: large;
+    text-align: center;
+    margin-top: -30px;
+    height: 220px;
+}
+.camb {
+    display: flex;
+    justify-content: space-evenly;
+}
+.camb1 {
+    margin: auto;
+    background-color: black;
+    display: block;
+    margin-top: 150px;
+    height: 200px;
+    width: 300px;
+    font-size: large;
+}
+.camb1 img {
+    width: 300px;
+    height: 120px;
+}
+.camb1 span {
+    word-wrap: break-word;
+    color: white;
+    font-size: large;
+    text-align: center;
+    margin-top: -30px;
+    height: 220px;
+}
+.camb2 {
+    margin: auto;
+    background-color: black;
+    display: block;
+    margin-top: 150px;
+    height: 200px;
+    width: 300px;
+    font-size: large;
+}
+.camb2 img {
+    width: 300px;
+    height: 120px;
+}
+.camb2 span {
+    word-wrap: break-word;
+    color: white;
+    font-size: large;
+    text-align: center;
+    margin-top: -30px;
+    height: 220px;
+}
+.camb3 {
+    margin: auto;
+    background-color: black;
+    display: block;
+    margin-top: 150px;
+    height: 200px;
+    width: 300px;
+    font-size: large;
+}
+.camb3 img {
+    width: 300px;
+    height: 120px;
+}
+.camb3 span {
+    word-wrap: break-word;
+    color: white;
+    text-align: center;
+    margin-top: -30px;
+    height: 220px;
+}
